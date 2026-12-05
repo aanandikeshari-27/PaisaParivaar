@@ -43,7 +43,6 @@ assets/images/paisaparivaar.png
 paisa-parivaar/
 ├── index.html
 ├── README.md
-├── COMPETITION_NOTES.md
 ├── css/
 │   └── style.css
 └── assets/
